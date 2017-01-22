@@ -6,6 +6,11 @@ Language
 
 * TODO
 
+Running Programs
+===============
+
+``java -classpath . Hello``
+
 Tools
 =====
 
